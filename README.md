@@ -1,0 +1,2 @@
+# Intelligent-System---Games
+HEURISTIC HIJRAH: QUEST FOR THE PAHALA
